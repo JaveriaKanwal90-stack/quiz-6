@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: white;
+    color: black;
+    padding: 40px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0e0e0d;
+}
+
+h2{
+    margin: 30px 0 20px;
+    color: #4d4a4a;
+    
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.box{
+    background-color: rgba(225, 215, 215, 0.852);
+    padding: 10px;
+    border: 3px solid rgb(182, 166, 166);
+    min-height: 50px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.ht:hover{
+    background: #61dbfb;
+}
+
+.ce:hover{
+    background: #5c63c7;
+}
+
+.html:hover{
+    background: #e34c26;
+}
+
+.css:hover{
+    background: #264de4;
+}
+
+.js:hover{
+    background: #f0db4f;
+    color: black;
+}
+
+.react:hover{
+    background: #61dbfb;
+    color: black;
+}
+
+.ts:hover{
+    background: #3776ab;
+}
+
+.cs:hover{
+    background: #5c63c7;
+
+}
+.python:hover{
+    background: #3776ab;
+}
+
+.php:hover{
+    background: #777bb3 ;
+}
+
+.java:hover{
+    background: #f89820;
+}
+
+.node:hover{
+    background: #3c873a;
+}
+
+.rb:hover{
+    background: #3c873a;
+}
+
+.c0:hover{
+    background: #777bb3;
+}
+
+.sw:hover{
+    background: #264de4;
+}
+
+.pl:hover{
+    background: #3c873a;
+}
+
+
+
+@media(max-width:992px){
+    .container{
+        grid-template-columns: repeat(2.1fr);
+    }
+}
+
+@media(max-width:600px){
+    .container{
+        grid-template-columns: 1fr;
+    }
+}
